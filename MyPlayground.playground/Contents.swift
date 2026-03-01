@@ -75,8 +75,6 @@ let raw = #"Hello, \#(name)!"#
 
 
 
-
-
 print(long_text)
 print(word)
 print(arr1)
